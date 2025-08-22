@@ -1,0 +1,77 @@
+body{/* estilo do corpo da pagina */
+  font-family:arial, sans-serif;/* define a fonte do texto*/
+  margin: 0; /*remove margem externa*/
+  padding:0;/* renove prencimento inrterno*/
+  background-color: #f2f2f2; /* define a cor de fundo do site*/
+}
+.capa img{
+  overflow-y: hidden; 
+  height: 750px;
+  width: 100%;
+  height: 100%;  
+}
+
+header{/* estilo do cabeçalho*/
+  background-color: #04531c;/* cor de fundo verde */
+  color:white; /* cor do texto branca */
+  padding:20px; /* espaço interno */
+text-align:center;/*centraliza o texto*/
+}
+
+nav{/* estilo da barra de navegação*/
+background-color: #333; /* cor de fundo cinza escuro*/
+padding: 10px;/*espaço interno*/
+text-align:center;/*centralizar os links*/
+}
+
+nav a{/* estilo dos lincks de navegação*/
+color: white;/*COR DO TEXTO BRANCO*/
+margin: 0 15PX; /*ESPAÇO ENTRE OS LINKS*/
+text-decoration: underline;/*Remover sublinhado*/
+}
+
+nav a:hover{/* efeito sobre passar o mouse sobre o link*/
+text-decoration: underline;/* aducionar sublinhado*/
+}
+
+main{ /*estilo da área principal de conteudo*/
+padding: 20px;/* Espaço interni*/
+}
+
+footer{/* estilo do rodapé*/
+background-color:#222;/* cor de fundo escura*/
+color: white;/*texto branco*/ 
+text-align: center;/*centralizar o texto*/
+padding: 10px;/*espaço interno*/
+position: fixed; /* fixa no final da tela*/
+bottom: 0; /*cola no rodapé*/
+width: 100%;/* ocupa toda a largura*/}
+
+/* Container flex para dividir em duas colunas */
+.container {
+  display: flex;
+  height: 100%;
+}
+
+/* Estilo comum para os dois lados */
+.lado-esquerdo,
+.lado-direito {
+  flex: 1; /* Ocupa metade da largura cada um */
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: justify;
+  overflow-y: auto;
+}
+
+.imagemladodireito {
+  height: 20%;
+  height: 750px;
+  width: 100%;
+  padding: 5px;
+}
+
+.lado-esquerdo {
+  text-align: justify;
+  
+}
+
